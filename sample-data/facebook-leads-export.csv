@@ -1,0 +1,6 @@
+full_name,email_address,phone_number,campaign_name,created_time,ad_notes
+Ananya Rao,ananya.rao@example.com,+91 9820012345,Sarjapur Plots - Spring Launch,2026-06-01 10:15:00,"Interested in 2BHK, asked for brochure"
+Vikram Shah,,9987766554,Meridian Tower Q2,2026-06-01 11:02:10,"Called twice, no response yet"
+Fatima Sheikh,"fatima.sheikh@example.com / f.sheikh2@gmail.com",9765432109,Eden Park Launch,2026-06-02 09:40:00,"Multiple emails on record, wants a site visit"
+,,,Random Campaign,2026-06-02 12:00:00,"No name, email, or phone captured by the form"
+Rohan Mehta,rohan.mehta@example.com,"9123456780 / 9123456781",Varah Swamy Residences,2026-06-03 08:30:00,"Gave two numbers, prefers WhatsApp"
